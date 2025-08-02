@@ -3,14 +3,11 @@ import { useNavigate, useLocation } from 'react-router-dom';
 import { 
   Home, 
   BarChart3, 
-  Camera, 
-  Image, 
   Calendar, 
   Users, 
   Settings, 
   Zap,
-  Play,
-  FileText
+  Play
 } from 'lucide-react';
 
 interface SidebarProps {
@@ -24,12 +21,9 @@ const Sidebar: React.FC<SidebarProps> = ({ activeItem, onItemClick }) => {
 
   const menuItems = [
     { id: 'dashboard', label: 'Dashboard', icon: Home, path: '/dashboard' },
+    { id: 'reels', label: 'Reel Creator', icon: Play, path: '/reels' },
     { id: 'analytics', label: 'Analytics', icon: BarChart3, path: '/analytics' },
     { id: 'campaigns', label: 'Campaigns', icon: Calendar, path: '/campaigns' },
-    { id: 'content', label: 'Content Hub', icon: FileText, path: '/content' },
-    { id: 'reels', label: 'Reel Creator', icon: Play, path: '/reels' },
-    { id: 'banners', label: 'Banner Studio', icon: Image, path: '/banners' },
-    { id: 'posts', label: 'Post Automation', icon: Camera, path: '/posts' },
     { id: 'audience', label: 'Audience', icon: Users, path: '/audience' },
     { id: 'automation', label: 'Automation', icon: Zap, path: '/automation' },
     { id: 'settings', label: 'Settings', icon: Settings, path: '/settings' },

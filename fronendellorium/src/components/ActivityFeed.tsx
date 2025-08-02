@@ -1,5 +1,5 @@
 import React from 'react';
-import { CheckCircle, Clock, AlertTriangle, Camera, Image } from 'lucide-react';
+import { CheckCircle, Clock, AlertTriangle, Play, Settings } from 'lucide-react';
 
 const ActivityFeed: React.FC = () => {
   const activities = [
@@ -7,8 +7,8 @@ const ActivityFeed: React.FC = () => {
       id: 1,
       type: 'success',
       icon: CheckCircle,
-      title: 'Instagram post published',
-      description: 'Summer campaign post went live',
+      title: 'Reel published successfully',
+      description: 'Product showcase reel went live on Instagram',
       time: '2 minutes ago',
       color: 'text-green-400'
     },
@@ -16,15 +16,15 @@ const ActivityFeed: React.FC = () => {
       id: 2,
       type: 'pending',
       icon: Clock,
-      title: 'Banner creation in progress',
-      description: 'AI is generating 5 banner variations',
+      title: 'Reel creation in progress',
+      description: 'AI is generating reel content and effects',
       time: '5 minutes ago',
       color: 'text-yellow-400'
     },
     {
       id: 3,
       type: 'success',
-      icon: Camera,
+      icon: Play,
       title: 'Reel scheduled successfully',
       description: 'Product showcase reel for tomorrow 9 AM',
       time: '15 minutes ago',
@@ -42,9 +42,9 @@ const ActivityFeed: React.FC = () => {
     {
       id: 5,
       type: 'success',
-      icon: Image,
-      title: 'Bulk content generated',
-      description: '20 posts created for next week',
+      icon: Settings,
+      title: 'Automation setup complete',
+      description: 'Reel scheduling automation is now active',
       time: '2 hours ago',
       color: 'text-blue-400'
     }

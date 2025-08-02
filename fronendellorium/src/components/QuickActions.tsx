@@ -1,20 +1,18 @@
 import React from 'react';
 import { useNavigate } from 'react-router-dom';
-import { Plus, Camera, Image, Play, Calendar, Zap } from 'lucide-react';
+import { Plus, Play, Calendar, Zap } from 'lucide-react';
 
 const QuickActions: React.FC = () => {
   const navigate = useNavigate();
 
   const actions = [
     { 
-      id: 'post', 
-      label: 'Create Post', 
-      icon: Camera, 
-      color: 'from-blue-500 to-blue-600',
-      onClick: () => navigate('/create-post')
+      id: 'reel', 
+      label: 'Create Reel', 
+      icon: Play, 
+      color: 'from-green-500 to-green-600',
+      onClick: () => navigate('/reels')
     },
-    { id: 'banner', label: 'Design Banner', icon: Image, color: 'from-purple-500 to-purple-600' },
-    { id: 'reel', label: 'Make Reel', icon: Play, color: 'from-green-500 to-green-600' },
     { id: 'campaign', label: 'New Campaign', icon: Calendar, color: 'from-orange-500 to-orange-600' },
     { id: 'automate', label: 'Setup Automation', icon: Zap, color: 'from-[#D40448] to-[#FF1744]' },
   ];

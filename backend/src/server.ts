@@ -11,7 +11,6 @@ import path from 'path';
 
 // Import database and routes
 import { database } from './utils/database';
-import postRoutes from './routes/postRoutes';
 import authRoutes from './routes/authRoutes';
 
 const app = express();
@@ -39,9 +38,6 @@ app.use(limiter);
 app.use(express.json({ limit: '50mb' }));
 app.use(express.urlencoded({ extended: true, limit: '50mb' }));
 
-// Serve uploaded files
-app.use('/uploads', express.static(path.join(__dirname, '../uploads')));
-
 // Health check endpoint
 app.get('/health', async (req, res) => {
   const dbStatus = database.getConnectionStatus();
@@ -58,14 +54,13 @@ app.get('/health', async (req, res) => {
     },
     services: {
       auth: '/api/auth',
-      posts: '/api/posts'
+      reels: '/api/reels'
     }
   });
 });
 
 // API Routes
 app.use('/api/auth', authRoutes);
-app.use('/api/posts', postRoutes);
 
 // 404 handler
 app.use('*', (req, res) => {
@@ -97,7 +92,7 @@ async function startServer() {
       console.log(`🚀 Server running on port ${PORT}`);
       console.log(`📊 Health check: http://localhost:${PORT}/health`);
       console.log(`🔐 Auth API: http://localhost:${PORT}/api/auth`);
-      console.log(`📝 Posts API: http://localhost:${PORT}/api/posts`);
+      console.log(`🎬 Reels API: http://localhost:${PORT}/api/reels (Coming Soon)`);
       console.log(`🌍 Environment: ${process.env.NODE_ENV || 'development'}`);
       console.log(`🤖 Gemini API Key: ${process.env.GEMINI_API_KEY ? 'Configured' : 'Missing'}`);
     });

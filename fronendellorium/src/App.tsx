@@ -4,7 +4,6 @@ import { AuthProvider, useAuth } from './contexts/AuthContext';
 import Sidebar from './components/Sidebar';
 import Header from './components/Header';
 import Dashboard from './pages/Dashboard';
-import CreatePost from './pages/CreatePost';
 import Login from './pages/Login';
 import Register from './pages/Register';
 
@@ -46,13 +45,10 @@ const MainLayout: React.FC = () => {
             <Routes>
               <Route path="/" element={<Dashboard />} />
               <Route path="/dashboard" element={<Dashboard />} />
-              <Route path="/create-post" element={<CreatePost />} />
+              <Route path="/reels" element={<div className="text-center py-20"><h2 className="text-2xl">Reel Creator - Full Functionality Coming Soon</h2></div>} />
               <Route path="/analytics" element={<div className="text-center py-20"><h2 className="text-2xl">Analytics Coming Soon</h2></div>} />
               <Route path="/campaigns" element={<div className="text-center py-20"><h2 className="text-2xl">Campaigns Coming Soon</h2></div>} />
               <Route path="/content" element={<div className="text-center py-20"><h2 className="text-2xl">Content Hub Coming Soon</h2></div>} />
-              <Route path="/reels" element={<div className="text-center py-20"><h2 className="text-2xl">Reel Creator Coming Soon</h2></div>} />
-              <Route path="/banners" element={<div className="text-center py-20"><h2 className="text-2xl">Banner Studio Coming Soon</h2></div>} />
-              <Route path="/posts" element={<div className="text-center py-20"><h2 className="text-2xl">Post Automation Coming Soon</h2></div>} />
               <Route path="/audience" element={<div className="text-center py-20"><h2 className="text-2xl">Audience Coming Soon</h2></div>} />
               <Route path="/automation" element={<div className="text-center py-20"><h2 className="text-2xl">Automation Coming Soon</h2></div>} />
               <Route path="/settings" element={<div className="text-center py-20"><h2 className="text-2xl">Settings Coming Soon</h2></div>} />
